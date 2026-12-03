@@ -2,6 +2,10 @@
 
 **SHELFCODE** is a free, open-source, self-hosted barcode database for any kind of store or collection: clothing, phones, books, parts, anything.
 
+### Disclaimer
+
+SHELFCODE is developed using AI.
+
 It is one program. Start it, and a simple window shows your addresses while the app runs in your browser, on this PC and on any phone, tablet or PC on the same network. Your database, photos and backups stay in one folder next to the program. Nothing goes to the cloud.
 
 ![Item list with filters generated from the category's fields](docs/items.png)
